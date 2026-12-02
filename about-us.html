@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Vane-Guard Sovereign Framework</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #3b82f6;
+            --accent-hover: #2563eb;
+            --border: #334155;
+        }
+
+        /* Navbar Styling */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--card-bg);
+            border-bottom: 1px solid #334155;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            height: 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            color: #f8fafc;
+            font-size: 1.25rem;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-item {
+            color: #94a3b8;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .nav-item:hover {
+            color: var(--accent);
+        }
+
+        /* Page Layout */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 100px 20px 40px 20px; /* Leaves space for fixed navbar */
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin-top: 0;
+            margin-bottom: 20px;
+            color: var(--text-main);
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: var(--text-main);
+            margin-top: 35px;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: var(--text-muted);
+            line-height: 1.7;
+            font-size: 1.05rem;
+        }
+
+        .highlight {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 25px;
+        }
+
+        li {
+            color: var(--text-muted);
+            line-height: 1.8;
+            margin-bottom: 8px;
+        }
+
+        li strong {
+            color: var(--text-main);
+        }
+
+        .badge-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+
+        .badge-group img {
+            height: 20px;
+            border-radius: 3px;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            color: var(--accent-hover);
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid var(--border);
+            margin: 30px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Global Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">Vane-Guard</a>
+            <div class="nav-links">
+                <a href="/" class="nav-item">Home</a>
+                <a href="/about-us.html" class="nav-item">About Us</a>
+                <a href="/contact-us.html" class="nav-item">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>About MD ABUL HOSSAIN</h1>
+        
+        <p>Hello, this is <span class="highlight">MD ABUL HOSSAIN</span>, Founder and leader of <span class="highlight">Vane Enterprise LLC</span>. I'm an experienced offshore architecture engineer and business entrepreneur focused on building enterprise-grade solutions for Fortune 500 companies including <strong>Amazon</strong> and <strong>Google</strong>. My expertise spans designing scalable systems, implementing AI-driven frameworks, and architecting robust cloud infrastructures.</p>
+
+        <p>As the founder and leader of <strong>Vane Enterprise LLC</strong>, I drive innovation through intelligent automation and sovereign AI frameworks. I'm deeply invested in open-source contributions and leading a talented team that delivers transformative technology solutions.</p>
+
+        <hr>
+
+        <h2>💼 Professional Background</h2>
+        <ul>
+            <li><strong>Business Owner & Entrepreneur:</strong> Founded and scaled Vane Enterprise LLC</li>
+            <li><strong>Offshore Architecture Engineer:</strong> Designed complex systems for Amazon, Google, and enterprise clients</li>
+            <li><strong>Google Admin Console Expert:</strong> Certified holder of Chrome Enterprise and Android Enterprise setup certifications</li>
+            <li><strong>GitHub App Developer:</strong> Creator of the "Vane-Guard-Sovereign-Orchestrator" deployed GitHub App</li>
+            <li><strong>AI Researcher & Developer:</strong> Specializing in preventing AI hallucinations and creating sovereign AI solutions</li>
+        </ul>
+
+        <hr>
+
+        <h2>🛠️ Core Competencies</h2>
+
+        <h3>AI & Machine Learning</h3>
+        <div class="badge-group">
+            <img src="https://shields.io" alt="AI Systems">
+            <img src="https://shields.io" alt="RAG Pipelines">
+            <img src="https://shields.io" alt="Truth AI">
+            <img src="https://shields.io" alt="Hallucination Prevention">
+        </div>
+
+        <h3>Enterprise & Cloud Platforms</h3>
+        <div class="badge-group">
+            <img src="https://shields.io" alt="Microsoft Azure">
+            <img src="https://shields.io" alt="Android Enterprise">
+            <img src="https://shields.io" alt="Cloud Architecture">
+        </div>
+
+        <h3>Development</h3>
+        <div class="badge-group">
+            <img src="https://shields.io" alt="Python">
+            <img src="https://shields.io" alt="JavaScript">
+            <img src="https://shields.io" alt="TypeScript">
+            <img src="https://shields.io" alt="Kotlin">
+        </div>
+
+        <hr>
+
+        <h2>🎓 Certifications & Learning</h2>
+        <ul>
+            <li>🎓 <strong>Android Enterprise Certified Developer</strong></li>
+            <li>📚 <strong>Microsoft AI Integration Specialist</strong> (In Progress)</li>
+            <li>🏅 <strong>Microsoft Learn Profile:</strong> <a href="https://microsoft.com" target="_blank" rel="noopener">mdabulhossain-6486</a></li>
+            <li>🛡️ <strong>Hospitality Security Management Course:</strong> Issued by EEBSSA Online <a href="https://ebssa-online.net" target="_blank" rel="noopener">[CERT-07C8537D5B]</a></li>
+                    <hr>
+
+        <h2>📚 Academic Citation & Verified DOI</h2>
+        <p>This framework is officially registered and archived with the European Union open-access infrastructure:</p>
+        
+        <div style="background: #161b22; border: 1px solid #30363d; padding: 15px; border-radius: 8px; margin-bottom: 25px; display: inline-flex; align-items: center; gap: 15px;">
+            <strong>👉 Official DOI:</strong>
+            <img src="https://github.com/user-attachments/assets/51ae8b22-3b1c-4f28-b91b-f8a3b5ff69e7" alt="Verified DOI" style="height: 20px; vertical-align: middle;">
+        </div>
+
+        <h3>Zenodo Archives</h3>
+        <ul>
+            <li>📄 <a href="https://zenodo.org/records/21303273" target="_blank" rel="noopener">Vane-Guard Sovereign Framework (v1.0.0) - Initial Diagnostic Release</a></li>
+            <li>📊 <a href="https://zenodo.org/records/21342530" target="_blank" rel="noopener">VANE-GUARD INTELLIGENCE PLATFORM</a></li>
+            <li>🛡️ <a href="https://zenodo.org/records/21301987" target="_blank" rel="noopener">Vane-Guard Sovereign Framework (v1.0): Enterprise Governance and Diagnostic Protocol</a></li>
+        </ul>
+
+        <div style="margin: 20px 0;">
+            <a href="https://github.com/sponsors/AnticipatedD" target="_blank" rel="noopener" style="display: inline-block; background: #db61a2; color: white; padding: 8px 16px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 0.9rem; margin-right: 10px;">💰 Become a Sponsor</a>
+            <a href="https://opencollective.com/vane-guard" target="_blank" rel="noopener" style="display: inline-block; background: #3385ff; color: white; padding: 8px 16px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 0.9rem;">☕ Open Collective</a>
+        </div>
+
+        <hr>
+
+        <h2>🛡️ Verified Security & Critical Infrastructure Credentials</h2>
+        
+        <!-- OPSWAT ICIP Component Card -->
+        <div style="background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 25px; display: flex; gap: 25px; align-items: flex-start; margin-top: 20px;">
+            <div style="text-align: center; flex-shrink: 0; width: 160px;">
+                <!-- Fallback to a professional vector lock icon if the local webp image asset isn't pushed to GitHub yet -->
+                <img src="https://shields.io" alt="OPSWAT ICIP Badge" style="width: 100%; border-radius: 6px; margin-bottom: 12px;">
+                <a href="https://credly.com" target="_blank" rel="noopener" style="font-size: 0.9rem; font-weight: bold; color: #58a6ff; text-decoration: none; display: block;">Verify Badge →</a>
+            </div>
+            <div style="flex-grow: 1;">
+                <h4 style="margin: 0 0 8px 0; color: #f8fafc; font-size: 1.25rem;">OPSWAT Introduction to Critical Infrastructure Protection (ICIP)</h4>
+                <p style="margin: 0 0 12px 0; font-size: 0.9rem; color: #8b949e;"><strong>Issuing Organization:</strong> OPSWAT • Issued June 2026</p>
+                <p style="margin: 0 0 15px 0; color: #c9d1d9; line-height: 1.6; font-size: 0.95rem;">Validates specialized industrial domain knowledge in securing Operational Technology (OT), Industrial Control Systems (ICS), and critical infrastructural digital assets against modern cyber threats.</p>
+                <a href="https://credly.com" target="_blank" rel="noopener" style="color: #58a6ff; text-decoration: none; font-size: 0.9rem; font-weight: 500;">View Public Credly Verification Link ↗</a>
+            </div>
+        </div>
+
+        </ul>
+    </div>
+
+</body>
+  </html>
